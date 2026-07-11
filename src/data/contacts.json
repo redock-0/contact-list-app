@@ -8,13 +8,13 @@
     { 
         "name" : "Mary Jane",
         "phone" : "81234592",
-        "address" : "Blk 123 Apple Street",
-        "description" : "Only call when urgent."
+        "address" : "Blk 456 Banana Road",
+        "description" : "Prefer to call"
     },
     { 
         "name" : "Bob Lee",
         "phone" : "89782534",
-        "address" : "Blk 123 Apple Street",
-        "description" : "Only call when urgent."
+        "address" : "Blk 789 Orange Crescent",
+        "description" : "Only SMS"
     }
 ]
